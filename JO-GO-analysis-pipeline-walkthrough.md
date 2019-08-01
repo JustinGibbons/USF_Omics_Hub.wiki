@@ -60,8 +60,8 @@ The run.topGO function will perform GO analysis using the topGO-package **^a^** 
 
 ##### Additional optional arguments (setting parameters) #####
 
-  + p = p.value threshold for significance; default is p <= 0.05
-  + fdr.p = FDR-corrected p.value for significance; default is fdr.p <= 0.05
+  + p = p-value threshold for significance; default is p <= 0.05
+  + fdr.p = FDR-corrected p-value for significance; default is fdr.p <= 0.05
 
 
 ```{r load necessary packages}
