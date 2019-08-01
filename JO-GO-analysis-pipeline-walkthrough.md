@@ -1,14 +1,16 @@
 ---
-title: "Gene functional-enrichment using JO's GO-analysis pipeline"
-author: "Author: J. Oberstaller"
-date: "Date: 7/18/2019"
-output: html_document
+# Gene functional-enrichment using JO's GO-analysis pipeline
+
+### Author: J. Oberstaller
+
+### Date: 7/18/2019
+
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 ```
-*This html-file was generated via an R Markdown document (file-extension ".Rmd", in the same folder as this .html file). Open the .Rmd file in RStudio and follow directions below to regenerate this analysis and all accompanying output-files. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.*
+*This html-file was generated via an R Markdown document (file-extension ".Rmd", in USF_Omics_Hub/GO/R). Open the .Rmd file in RStudio and follow directions below to regenerate this analysis and all accompanying output-files. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.*
 
 *Clicking the **Knit** button in RStudio generates an html-file that includes both content as well as the output of any embedded R code-chunks within the document. It may also be informative to use RStudio to run the code in the .Rmd document chunk-by-chunk by pressing the "play" buttons to better-understand each step.*
 ```{r load source functions, message=FALSE}
