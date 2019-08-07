@@ -1,4 +1,4 @@
-# USF Omics Hub Services Frequently-Asked Questions
+<h1 style align="center">USF Omics Hub Frequently-Asked Questions</h1>
 
 ## What is the purpose of the Hub?
 
